@@ -10,7 +10,7 @@ Nahraje se na hosting jako soubory. Nepřidávej npm, bundler ani framework, pok
 
 ## Struktura
 
-Web běží na GitHub Pages: https://romantycka.github.io/relax-studio-lea/
+Web běží na GitHub Pages: https://makeworks-urbio.github.io/relax-studio-lea/
 Kořenový `index.html` je rozcestník na varianty (`web/` a `web-v3/`), klient si podle
 něj vybírá. Repozitář je veřejný.
 
